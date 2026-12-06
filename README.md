@@ -14,6 +14,7 @@ I help small businesses clean up messy data, automate spreadsheet busywork, and 
 ## 🚀 Featured Projects
 | Project | What it does |
 |---|---|
+| [matchettdata-site](https://github.com/cmatch92/matchettdata-site) | One-page business website built with HTML, CSS, and JavaScript, live at [matchettdata.com](https://matchettdata.com) |
 | [data-spreadsheet-cleaner](https://github.com/cmatch92/data-spreadsheet-cleaner) | Local Python tool that cleans customer and invoice spreadsheets, backed by automated tests |
 | [Webscraper-Automation](https://github.com/cmatch92/Webscraper-Automation) | Configurable Python scraper with a command line interface, CSV export, and tests |
 | [Arcane-Tower-Adventure](https://github.com/cmatch92/Arcane-Tower-Adventure) | Text adventure game built with modular functions and dictionary-based logic |
@@ -28,3 +29,4 @@ I help small businesses clean up messy data, automate spreadsheet busywork, and 
 
 ## 📩 Get in Touch
 - 📧 [c.match832@matchettdata.com](mailto:c.match832@matchettdata.com)
+- 🌐 [matchettdata.com](https://matchettdata.com)
